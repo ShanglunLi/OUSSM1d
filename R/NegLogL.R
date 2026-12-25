@@ -84,7 +84,7 @@ neglogL.H.fixed <- function(para, H, N, ytn, tn.diff) {
   
   atn <- rep(NA, N)
   Ptn <- rep(NA, N)
-  atn[1] <- mu
+  atn[1] <- 0
   Ptn[1] <- sigma / (2*theta)
   
   unique.t <- sort(unique(tn.diff))
@@ -144,7 +144,7 @@ neglogL.theta.fixed <- function(para, theta, N, ytn, tn.diff) {
   
   atn <- rep(NA, N)
   Ptn <- rep(NA, N)
-  atn[1] <- mu
+  atn[1] <- 0
   Ptn[1] <- sigma / (2*theta)
   
   unique.t <- sort(unique(tn.diff))
@@ -203,7 +203,7 @@ neglogL.theta.H.fixed <- function(para, H, theta, N, ytn, tn.diff) {
   
   atn <- rep(NA, N)
   Ptn <- rep(NA, N)
-  atn[1] <- mu
+  atn[1] <- 0
   Ptn[1] <- sigma / (2*theta)
   
   unique.t <- sort(unique(tn.diff))
@@ -286,7 +286,7 @@ neglogL.2mu <- function(para, N, ytn, tn.diff, split.pt) {
   
   atn <- rep(NA, split.pt)
   Ptn <- rep(NA, split.pt)
-  atn[1] <- mu1
+  atn[1] <- 0
   Ptn[1] <- sigma / (2*theta)
   
   Ktn <- rep(NA, split.pt)
@@ -309,7 +309,7 @@ neglogL.2mu <- function(para, N, ytn, tn.diff, split.pt) {
   
   atn <- rep(NA, (N - split.pt))
   Ptn <- rep(NA, (N - split.pt))
-  atn[1] <- mu2
+  atn[1] <- 0
   Ptn[1] <- sigma / (2*theta)
   
   Ktn <- rep(NA, (N - split.pt))
@@ -378,7 +378,7 @@ neglogL.H.fixed.2mu <- function(para, H, N, ytn, tn.diff, split.pt) {
   
   atn <- rep(NA, split.pt)
   Ptn <- rep(NA, split.pt)
-  atn[1] <- mu1
+  atn[1] <- 0
   Ptn[1] <- sigma / (2*theta)
   
   Ktn <- rep(NA, split.pt)
@@ -401,7 +401,7 @@ neglogL.H.fixed.2mu <- function(para, H, N, ytn, tn.diff, split.pt) {
   
   atn <- rep(NA, (N - split.pt))
   Ptn <- rep(NA, (N - split.pt))
-  atn[1] <- mu2
+  atn[1] <- 0
   Ptn[1] <- sigma / (2*theta)
   
   Ktn <- rep(NA, (N - split.pt))
@@ -468,7 +468,7 @@ neglogL.theta.H.fixed.2mu <- function(para, H, theta, N, ytn, tn.diff, split.pt)
   
   atn <- rep(NA, split.pt)
   Ptn <- rep(NA, split.pt)
-  atn[1] <- mu1
+  atn[1] <- 0
   Ptn[1] <- sigma / (2*theta)
   
   Ktn <- rep(NA, split.pt)
@@ -491,7 +491,7 @@ neglogL.theta.H.fixed.2mu <- function(para, H, theta, N, ytn, tn.diff, split.pt)
   
   atn <- rep(NA, (N - split.pt))
   Ptn <- rep(NA, (N - split.pt))
-  atn[1] <- mu2
+  atn[1] <- 0
   Ptn[1] <- sigma / (2*theta)
   
   Ktn <- rep(NA, (N - split.pt))
@@ -539,7 +539,7 @@ neglogL.local <- function(para, N, ytn, tn.diff) {
   
   atn <- rep(NA, N)
   Ptn <- rep(NA, N)
-  atn[1] <- mu
+  atn[1] <- 0
   Ptn[1] <- sigma
   
   unique.t <- sort(unique(tn.diff))
@@ -611,7 +611,7 @@ neglogL.local.2mu <- function(para, N, ytn, tn.diff, split.pt) {
   
   atn <- rep(NA, split.pt)
   Ptn <- rep(NA, split.pt)
-  atn[1] <- mu1
+  atn[1] <- 0
   Ptn[1] <- sigma
   
   Ktn <- rep(NA, split.pt)
@@ -635,7 +635,7 @@ neglogL.local.2mu <- function(para, N, ytn, tn.diff, split.pt) {
   
   atn <- rep(NA, (N-split.pt))
   Ptn <- rep(NA, (N-split.pt))
-  atn[1] <- mu2
+  atn[1] <- 0
   Ptn[1] <- sigma
   
   Ktn <- rep(NA, (N-split.pt))
