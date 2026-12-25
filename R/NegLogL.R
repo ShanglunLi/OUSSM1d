@@ -24,7 +24,7 @@ neglogL <- function(para, N, ytn, tn.diff) {
   
   atn <- rep(NA, N)
   Ptn <- rep(NA, N)
-  atn[1] <- mu
+  atn[1] <- 0
   Ptn[1] <- sigma / (2*theta)
   
   unique.t <- sort(unique(tn.diff))
