@@ -18,7 +18,7 @@ cal.vtn.Ftn <- function(para, N, ytn, tn.diff) {
   
   atn <- rep(NA, N)
   Ptn <- rep(NA, N)
-  atn[1] <- mu
+  atn[1] <- 0
   Ptn[1] <- sigma / (2*theta)
   
   unique.t <- sort(unique(tn.diff))
@@ -75,7 +75,7 @@ cal.vtn.Ftn.2mu <- function(para, N, ytn, tn.diff, split.pt) {
   
   atn <- rep(NA, N)
   Ptn <- rep(NA, N)
-  atn[1] <- mu1
+  atn[1] <- 0
   Ptn[1] <- sigma / (2*theta)
   
   unique.t <- sort(unique(tn.diff))
